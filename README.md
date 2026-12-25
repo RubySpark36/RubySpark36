@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi everyone, I'm RubySpark36 🍕
 
-<!--
-**RubySpark36/RubySpark36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Always learning something new
 
-Here are some ideas to get you started:
+> Good evening! Studying algorithms. Mostly Python & SQL. Loves yoga. 🧪 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- TypeScript & React
+- Julia
+- Go & Docker
+- Python & PyTorch
+- Kotlin
+- Swift & iOS
+
+### About me
+
+- 💬 Ask me about CLI design
+- 🌱 Learning Turkish and Greek
+- 🔭 Currently building a self-hosted dashboard
+
+### Languages
+
+- Speaks Ukrainian, Danish & a bit of Romanian
+
+### Off the clock
+
+- ⚡ I own more keyboards than desks.
+
+### Beyond code
+
+- Loves pixel art
+- Always up for a good book recommendation
+
+### These days
+
+- 📍 Around Boston, United States
+- 📚 Learning Scala and Haskell
+- 🧪 Exploring APIs
+
+_That's all for now — have a great day._
